@@ -1,3 +1,9 @@
+**Karl Abiline, Pera Kasemsripitak, Gaven Ren** · with Apart Research · Swarm Alignment Hackathon, November 2026 · **Top 10% of 437 projects** · [Project page](https://apartresearch.com/project/selection-against-safety-2f5hbbqdyt) · [Paper](submission.pdf)
+
+Does an AI coordinator learn to sideline workers who raise valid objections when those objections cost it points? Across 3 language models, 990 runs and 59,400 assignment decisions: when audits are rare, a careful worker who objects loses 7–8 points of their share of the next five assignments, and teams commit 29–38% more violations than random assignment, so learning made things worse than not learning at all. Frequent enough audits flip the pattern. The shifts matched a rational Bayesian learner, which points to the reward design rather than an LLM-specific bias.
+
+---
+
 # Selection Against Safety
 
 Does an LLM coordinator that repeatedly assigns work learn to route tasks away
